@@ -36,8 +36,8 @@ After creating the first character, the user can keep adding characters to a ros
 ### Command line (g++)
 
 ```bash
-git clone https://github.com/NotRob-gif/Basic-RPG-character-builder-.git
-cd Basic-RPG-character-builder-
+git clone https://github.com/NotRob-gif/rpg-character-builder.git
+cd rpg-character-builder
 g++ -o CharacterBuilder main.cpp GameCharacter.cpp Validation.cpp
 ./CharacterBuilder
 ```
@@ -69,7 +69,7 @@ This project helped me practice several core C++ concepts, including:
 ## Project Structure
 
 ```text
-Basic-RPG-character-builder-/
+rpg-character-builder/
 │
 ├── GameCharacter.h
 ├── GameCharacter.cpp
